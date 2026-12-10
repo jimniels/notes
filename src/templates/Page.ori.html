@@ -1,10 +1,18 @@
 <!DOCTYPE html>
-<!-- ( _ : { path: string, site: Site,children: string, title: string, head?: string } ) -->
+<!-- ( _ : { path: string, site: Site, children: string, title: string, description?: string, note?: Note, head?: string } ) -->
 <html lang="en" data-theme="Notes" id="top">
   <head>
     <meta charset="UTF-8" />
     <title>${_.title}</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    ${<templates/meta.js>({
+      siteName: _.site.title
+      baseUrl: _.site.home_page_url
+      title: _.title
+      path: _.path
+      description: _.description
+      note: _.note
+    })}
     <link rel="icon" href="/favicon.ico" />
     <link rel="stylesheet" href="/styles.css" />
 

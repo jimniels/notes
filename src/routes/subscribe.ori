@@ -2,6 +2,7 @@
   site,
   title: "Subscribe | Jim Nielsen’s Notes",
   path: "/subscribe/",
+  description: "Follow Jim Nielsen’s Notes in your feed reader via RSS or JSON Feed.",
   head: `<style>
   main ul {
     display: grid;

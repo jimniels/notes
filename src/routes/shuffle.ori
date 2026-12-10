@@ -2,6 +2,7 @@
   site,
   title: "Shuffle",
   path: "/shuffle/",
+  description: "Jump to a random note from Jim Nielsen’s Notes.",
   head: `<style>
     nav a[aria-current="page"] {
       border: none;

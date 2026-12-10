@@ -1,6 +1,7 @@
 (site) => <templates/Page.ori.html>({
   site,
   title: "Search | Jim Nielsen’s Notes",
+  description: `All ${site.items.length.toLocaleString()} notes Jim Nielsen has ever published, on one page.`,
   children: `
     <header>
       <h1>Search</h1>

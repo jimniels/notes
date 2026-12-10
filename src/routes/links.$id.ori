@@ -1,6 +1,7 @@
 ({ site, domain, notes }) => templates/Page.ori.html({
   site,
   path: `/links/${domain}/`
+  description: `${notes.length.toLocaleString()} note${notes.length === 1 ? "" : "s"} by Jim Nielsen linking to ${domain}, most recently “${notes[0].title}”.`,
   title: `Links to ${domain} | Jim Nielsen’s Notes`,
   children: `
   <header>
