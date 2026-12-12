@@ -48,9 +48,15 @@ export default function meta({
     tag("property", "og:title", ogTitle),
     tag("property", "og:description", description),
     tag("property", "og:url", url),
+    tag("property", "og:image", `${baseUrl}/og-image.png`),
+    tag(
+      "property",
+      "og:image:alt",
+      "White hand-drawn JN monogram inside a circle on a bright blue background"
+    ),
     tag("property", "og:type", ogType),
     ...extra,
-    tag("name", "twitter:card", "summary"),
+    tag("name", "twitter:card", "summary_large_image"),
   ]
     .filter(Boolean)
     .join("\n    ");
