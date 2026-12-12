@@ -1,6 +1,7 @@
 ({ site, notesByDomain }) => templates/Page.ori.html({
   site,
   path: `/links/`
+  description: "Browse Jim Nielsen’s notes by the site they link to.",
   title: "Links | Jim Nielsen’s Notes",
   head: `<style>
   .site-list {

@@ -1,6 +1,7 @@
 (site, post) => <templates/Page.ori.html>({
   site,
   title: `${post.title} | Jim Nielsen’s Notes`,
+  note: post,
   children: `<main>${<templates/Note.ori.html>({ note: post, site })}</main>`
   path: `/n/${post.id}/`
 })

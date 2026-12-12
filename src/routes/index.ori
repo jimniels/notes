@@ -2,6 +2,7 @@
   site
   path: "/"
   title: "Jim Nielsen’s Notes"
+  description: "Quoting others & adding my 2¢ — a link blog by Jim Nielsen."
   children: `
   <header>
     <h1>Jim Nielsen’s Notes</h1>
